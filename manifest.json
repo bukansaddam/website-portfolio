@@ -1,0 +1,23 @@
+{
+  "name": "Firlana Saddam Pramadhan | Mobile Developer",
+  "short_name": "Saddam Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#B43923",
+  "description": "Portfolio of Firlana Saddam Pramadhan, Mobile Developer specializing in Flutter, Clean Architecture, and Android.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icons/android-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
